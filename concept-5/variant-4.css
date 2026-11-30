@@ -205,6 +205,8 @@
     --offer-button-rise: -18px;
     --offer-motion-duration: 420ms;
     --offer-motion-easing: cubic-bezier(.2, .8, .2, 1);
+    --offer-return-duration: 650ms;
+    --offer-return-easing: cubic-bezier(.4, 0, .2, 1);
   }
 
   .v4-special-viewport:has(.is-tilting) {
@@ -218,6 +220,11 @@
 
   .v4-special-cards .is-tilting {
     z-index: 4;
+  }
+
+  .v4-special-cards .is-tilting:not(.has-tilt) {
+    --offer-motion-duration: var(--offer-return-duration);
+    --offer-motion-easing: var(--offer-return-easing);
   }
 
   .v4-offer-surface {
