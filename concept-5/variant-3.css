@@ -1,0 +1,433 @@
+[data-market-variant="3"] {
+  padding-top: calc(185px * var(--scale, 1));
+}
+
+.v3-special {
+  position: relative;
+  isolation: isolate;
+  width: 1600px;
+  height: 1122px;
+  margin-inline: auto;
+  overflow: clip;
+  zoom: var(--scale, 1);
+  color: #000;
+  font-family: "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+}
+
+.v3-special :is(h2, h3, p) {
+  margin: 0;
+}
+
+.v3-special-heading {
+  position: relative;
+  display: grid;
+  grid-template-columns: 878px 357px 1fr;
+  align-items: start;
+  margin-inline: 80px;
+  padding-top: 24px;
+}
+
+.v3-special-heading h2 {
+  font: 500 82px / .8 "Roboto Flex", sans-serif;
+  font-variation-settings: "opsz" 82, "wdth" 35;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.v3-special-heading p {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.35;
+}
+
+.v3-special-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-right: -1px;
+  margin-top: 2px;
+}
+
+.v3-special-controls button {
+  display: grid;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.v3-special-controls button:first-child img {
+  transform: scaleX(-1);
+}
+
+.v3-special-basil,
+.v3-special-berries {
+  position: absolute;
+  pointer-events: none;
+}
+
+.v3-special-basil {
+  top: 643.28px;
+  left: -84px;
+  width: 599.292px;
+  height: 427.086px;
+  object-fit: cover;
+  transform: rotate(15deg);
+}
+
+.v3-special-berries {
+  top: 722px;
+  left: 1343px;
+  width: 194px;
+  height: 150px;
+}
+
+.v3-offer {
+  --offset: 0px;
+  --size: 1;
+  --badge: url("assets/variant-3/c48a7.svg");
+  --arrow: url("assets/variant-3/18846.svg");
+  position: absolute;
+  z-index: 3;
+  top: 140px;
+  left: calc(50% + .5px);
+  width: 448px;
+  height: 661px;
+  overflow: clip;
+  border-radius: 64px;
+  background: #f0e1d5;
+  color: #fff;
+  transform: translateX(calc(-50% + var(--offset))) scale(var(--size));
+  cursor: grab;
+  user-select: none;
+  transition: transform 360ms ease, filter 360ms ease, opacity 360ms ease;
+}
+
+.v3-offer:is([data-slot="-1"], [data-slot="1"]) {
+  --size: .8;
+  --badge: url("assets/variant-3/adb67.svg");
+  --arrow: url("assets/variant-3/2247c.svg");
+  z-index: 2;
+}
+
+.v3-offer:is([data-slot="-2"], [data-slot="2"]) {
+  --size: .64;
+  --badge: url("assets/variant-3/120ba.svg");
+  --arrow: url("assets/variant-3/2725a.svg");
+  z-index: 1;
+  filter: blur(6px);
+  opacity: .5;
+}
+
+.v3-offer[data-slot="-2"] { --offset: -576.64px; }
+.v3-offer[data-slot="-1"] { --offset: -346.8px; }
+.v3-offer[data-slot="1"] { --offset: 346.8px; }
+.v3-offer[data-slot="2"] { --offset: 576.36px; }
+
+.v3-offer--wrapping {
+  transition: none;
+}
+
+.v3-special-cards.is-dragging :is(.v3-offer, .v3-offer-buy-area) {
+  cursor: grabbing;
+}
+
+.v3-offer-photo {
+  position: absolute;
+  top: var(--photo-y, 0%);
+  left: var(--photo-x, 0%);
+  width: var(--photo-width, 100%);
+  height: var(--photo-height, 100%);
+  max-width: none;
+  pointer-events: none;
+}
+
+.v3-offer--cheese {
+  --photo-x: .15%;
+  --photo-y: -7.62%;
+  --photo-width: 103.56%;
+  --photo-height: 111.31%;
+}
+
+.v3-offer--honey,
+.v3-offer--duck {
+  color: #171717;
+}
+
+.v3-offer--honey .v3-offer-photo:first-child {
+  object-fit: cover;
+}
+
+.v3-offer--honey .v3-offer-photo:nth-child(2) {
+  --photo-x: -3.11%;
+  --photo-y: -5.87%;
+  --photo-width: 112.85%;
+  --photo-height: 111.98%;
+}
+
+.v3-offer--jam {
+  --photo-x: -6.06%;
+  --photo-y: -17.55%;
+  --photo-width: 112.35%;
+  --photo-height: 128.7%;
+}
+
+.v3-offer--duck {
+  --photo-x: -9.72%;
+  --photo-y: -22.08%;
+  --photo-width: 122.99%;
+  --photo-height: 122.04%;
+}
+
+.v3-offer--honey-alt {
+  --photo-x: -3.1%;
+  --photo-y: -2.53%;
+  --photo-width: 112.61%;
+  --photo-height: 105.31%;
+}
+
+.v3-offer-tag {
+  position: absolute;
+  top: 41px;
+  left: 38px;
+  display: flex;
+  align-items: center;
+  height: 42px;
+  padding-inline: 18px;
+  border-radius: 20px;
+  background: #94a143;
+  color: #fff;
+  font: 500 14px / 1.35 "Montserrat", sans-serif;
+}
+
+.v3-offer h3,
+.v3-offer-discount strong {
+  font-family: "Roboto Flex", sans-serif;
+  font-weight: 750;
+  font-variation-settings: "wdth" 140;
+}
+
+.v3-offer h3 {
+  position: absolute;
+  inset: 135px 32px auto;
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -.05em;
+  text-align: center;
+}
+
+.v3-offer-discount {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-content: center;
+  width: 110px;
+  height: 110px;
+  background: var(--badge) center / 94.04% 93.61% no-repeat;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+  text-align: center;
+}
+
+.v3-offer-discount strong {
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: -.03em;
+}
+
+.v3-offer-buy-area {
+  position: absolute;
+  top: 558px;
+  left: 114px;
+  cursor: pointer;
+}
+
+.v3-offer-buy {
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 221px;
+  height: 64px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: #fff;
+  color: #000;
+  opacity: 1;
+  font: 500 16px / 1 "Geologica Market", sans-serif;
+  letter-spacing: -.02em;
+}
+
+.v3-offer-buy-area:hover .v3-offer-buy {
+  color: #94a045;
+}
+
+.v3-offer-buy .offer-buy-arrow {
+  width: 24px;
+  height: 24px;
+}
+
+.v3-offer-buy-area:hover .offer-buy-arrow {
+  width: 39px;
+}
+
+.v3-offer-buy .offer-buy-arrow::before {
+  width: 24px;
+  mask-image: var(--arrow);
+}
+
+.v3-offer-buy .offer-buy-arrow::after {
+  left: 3.6px;
+  right: 19px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .v3-offer-buy {
+    transition: color 200ms ease;
+  }
+}
+
+.v3-offer:is([data-slot="-2"], [data-slot="2"]) .v3-offer-buy {
+  border-radius: 100px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v3-offer {
+    transition: none;
+  }
+}
+
+.v3-products {
+  position: relative;
+  z-index: 1;
+  width: 1600px;
+  margin-top: -50px;
+  margin-inline: auto;
+  padding-inline: 81.5px 78.5px;
+  zoom: var(--scale, 1);
+  font-family: "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+}
+
+.v3-products-heading {
+  display: grid;
+  grid-template-columns: 878px 536px;
+  align-items: start;
+  min-height: 148px;
+  color: #000;
+}
+
+.v3-products-heading h2 {
+  margin: 6px 0 0;
+  font: 500 82px / .8 "Roboto Flex", sans-serif;
+  font-variation-settings: "opsz" 82, "wdth" 35;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.v3-products-heading p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.35;
+}
+
+.v3-products-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px 24px;
+}
+
+.v3-products .exclusive-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 16px;
+  background: var(--v3-product-color);
+}
+
+.v3-product--sausage { --v3-product-color: #716f75; }
+.v3-product--strawberries { --v3-product-color: #ff6d5a; }
+.v3-product--flour { --v3-product-color: #ffe97f; }
+.v3-product--snails { --v3-product-color: #a49d95; }
+.v3-product--cheese { --v3-product-color: #6aa396; }
+.v3-product--honey { --v3-product-color: #f27b0e; }
+
+.v3-products .exclusive-card-photo {
+  position: relative;
+  z-index: auto;
+  height: 208px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.v3-products .exclusive-card-main {
+  height: 100%;
+}
+
+.v3-product--sausage .exclusive-card-frame:first-child img {
+  top: -44.47%;
+  left: -17.02%;
+  width: 117.02%;
+  height: 188.93%;
+}
+
+.v3-products .exclusive-card-pagination {
+  top: auto;
+  bottom: 16px;
+  inset-inline: 16px;
+}
+
+.v3-product-details {
+  position: relative;
+  height: 208px;
+}
+
+.v3-products .exclusive-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 156px;
+  overflow: hidden;
+}
+
+.v3-products .exclusive-card-content h3 {
+  flex: none;
+  overflow-wrap: anywhere;
+}
+
+.v3-product-description {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.v3-products .v3-product-description p {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--v3-description-lines, 4);
+}
+
+.v3-products .offer-buy-arrow::before {
+  mask-image: url("assets/variant-3/products/db6f9.svg");
+}
+
+.v3-products .offer-buy-arrow::after {
+  left: 4.25px;
+}
+
+.v3-products .exclusive-card-divider {
+  top: 155px;
+  bottom: auto;
+  left: 14px;
+}

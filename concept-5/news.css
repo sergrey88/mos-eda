@@ -1,0 +1,125 @@
+.market-news {
+  scroll-margin-top: 64px;
+}
+
+.market-news-composition {
+  position: relative;
+  width: 1600px;
+  min-height: 623px;
+  margin-inline: auto;
+  padding: 292px 80px 0;
+  zoom: var(--scale, 1);
+  color: #000;
+  font: 400 16px / 1.35 "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+}
+
+.market-news-section-divider {
+  position: absolute;
+  z-index: 1;
+  top: 171px;
+  left: 80px;
+}
+
+.market-news-decor {
+  position: absolute;
+  top: 0;
+  left: 1264px;
+  width: 550px;
+  height: 392px;
+  pointer-events: none;
+}
+
+.market-news-decor img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.market-news-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: 372px 1fr;
+  align-items: start;
+}
+
+#news-title {
+  margin: 1px 0 0 4px;
+  font: 500 82px / .9 "Roboto Flex", sans-serif;
+  font-variation-settings: "opsz" 82, "wdth" 35;
+  text-transform: uppercase;
+}
+
+.market-news-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 64px;
+}
+
+.market-news-card {
+  position: relative;
+  display: grid;
+  grid-template-rows: 22px minmax(66px, auto) 20px;
+  gap: 16px;
+  justify-items: start;
+  cursor: pointer;
+  transition: color 200ms ease;
+}
+
+.market-news-card:hover {
+  color: #94A045;
+}
+
+.market-news-card time {
+  color: rgb(0 0 0 / 50%);
+}
+
+.market-news-card h3 {
+  margin: 0;
+  font: inherit;
+}
+
+.market-news-card-divider {
+  position: absolute;
+  top: 50%;
+  left: -32px;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.market-news-read {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 500 16px / 1 "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+  letter-spacing: -.02em;
+  opacity: 1;
+}
+
+.market-news-read:disabled {
+  pointer-events: none;
+}
+
+.market-news-arrow {
+  width: 20px;
+  height: 20px;
+  background: currentColor;
+  mask: url("assets/news/arrow-diagonal.svg") center / contain no-repeat;
+  transition: transform 200ms ease;
+}
+
+.market-news-card:hover .market-news-arrow {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .market-news-card, .market-news-arrow {
+    transition: none;
+  }
+}

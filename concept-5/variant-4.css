@@ -1,0 +1,185 @@
+.v4-special {
+  height: 1248px;
+}
+
+.v4-special-heading {
+  z-index: 1;
+  grid-template-columns: 878px 357px;
+  grid-template-rows: 90px auto;
+  padding-top: 209px;
+}
+
+.v4-special-controls {
+  grid-column: 2;
+  justify-content: flex-start;
+  margin: 0;
+}
+
+.v4-special-controls button:disabled {
+  opacity: .3;
+  cursor: default;
+}
+
+.v4-special-basil,
+.v4-special-berries {
+  position: absolute;
+  pointer-events: none;
+}
+
+.v4-special-basil {
+  top: 161.08px;
+  left: 1185.67px;
+  width: 605.798px;
+  height: 370.883px;
+  overflow: hidden;
+  border-top-right-radius: 215.861px;
+  transform: rotate(-165deg) scaleY(-1);
+}
+
+.v4-special-basil img {
+  position: absolute;
+  top: -16.4%;
+  width: 100%;
+  height: 116.4%;
+}
+
+.v4-special-berries {
+  top: 992px;
+  left: -47px;
+  width: 330px;
+  height: 256px;
+}
+
+.v4-special-cards {
+  position: absolute;
+  top: 395px;
+  left: 80px;
+  display: flex;
+  gap: 48px;
+  touch-action: pan-y;
+}
+
+.v4-special-cards.is-shifted {
+  transform: translateX(-496px);
+}
+
+.v4-special-cards .v3-offer {
+  position: relative;
+  top: auto;
+  left: auto;
+  flex: none;
+  transform: none;
+}
+
+.v4-special-cards .v3-offer-discount > * {
+  position: absolute;
+  left: calc(50% + .5px);
+  translate: -50%;
+  white-space: nowrap;
+}
+
+.v4-special-cards .v3-offer-discount > :first-child {
+  top: 20px;
+}
+
+.v4-special-cards .v3-offer-discount strong {
+  top: 40px;
+}
+
+.v4-special-cards .v3-offer-discount > :last-child {
+  top: 69px;
+}
+
+.v4-special-cards .v3-offer--cheese .v3-offer-buy {
+  border-radius: 100px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .v4-special-cards {
+    transition: transform 360ms ease;
+  }
+}
+
+.v4-products {
+  width: 1600px;
+  margin-inline: auto;
+  padding-inline: 80px;
+  zoom: var(--scale, 1);
+  font-family: "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+}
+
+.v4-products .exclusive-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  height: 244px;
+  padding: 16px;
+}
+
+.v4-products .exclusive-card-main {
+  width: 60.78%;
+  height: 262px;
+}
+
+.v4-product--sausage .exclusive-card-frame:first-child .exclusive-card-main {
+  top: -116.51px;
+  left: -10.345%;
+  width: 71.125%;
+  height: 495px;
+  object-fit: fill;
+}
+
+.v4-products .exclusive-card-blur {
+  inset: -23px -115px auto auto;
+  width: 332px;
+  height: 308px;
+  transform: scaleX(-1);
+}
+
+.v4-product--sausage .exclusive-card-frame:first-child .exclusive-card-blur {
+  transform: none;
+}
+
+.v4-product-photo-area {
+  position: relative;
+}
+
+.v4-products .exclusive-card-pagination {
+  inset: auto 0 0;
+  pointer-events: none;
+}
+
+.v4-product-details {
+  position: relative;
+}
+
+.v4-products .exclusive-card-content {
+  height: 160px;
+}
+
+.v4-products .exclusive-card-content p {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.v4-product--snails .exclusive-card-content p {
+  -webkit-line-clamp: 2;
+}
+
+.v4-products .offer-buy-arrow::before {
+  mask-image: url("assets/variant-3/products/db6f9.svg");
+}
+
+.v4-products .offer-buy-arrow::after {
+  left: 4.25px;
+}
+
+.v4-product-divider {
+  position: absolute;
+  top: 159px;
+  left: 14px;
+  pointer-events: none;
+}

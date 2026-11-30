@@ -1,0 +1,95 @@
+.market-variants {
+  position: relative;
+  margin-top: calc(-248px * var(--scale, 1));
+}
+
+.market-variant-controls {
+  position: fixed;
+  z-index: 1009;
+  inset-inline: 0;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  width: fit-content;
+  margin-inline: auto;
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 24px;
+  pointer-events: none;
+  transition: opacity 350ms ease, translate 350ms cubic-bezier(.22, 1, .36, 1),
+    visibility 0s linear 350ms;
+}
+
+.market-variant-controls.is-visible {
+  opacity: 1;
+  visibility: visible;
+  translate: none;
+  transition-delay: 0s;
+}
+
+.market-variant-controls fieldset {
+  display: inline-flex;
+  gap: 4px;
+  margin: 0;
+  padding: 4px;
+  border: 1px solid #e8e8e8;
+  border-radius: 100px;
+  background: #fff;
+  font: 400 16px / 1.35 "Geologica Market", sans-serif;
+  pointer-events: none;
+  zoom: var(--scale, 1);
+}
+
+.market-variant-controls.is-visible fieldset {
+  pointer-events: auto;
+}
+
+.market-variant-controls label {
+  position: relative;
+  cursor: pointer;
+}
+
+.market-variant-controls input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.market-variant-controls span {
+  display: block;
+  border-radius: 100px;
+  padding: 8px 16px;
+  white-space: nowrap;
+}
+
+.market-variant-controls input:checked + span {
+  background: #94a045;
+  color: #171717;
+}
+
+.market-variant-controls input:not(:checked) + span:hover {
+  background: #f0f2e7;
+}
+
+.market-variant-controls input:focus-visible + span {
+  outline: 2px solid #171717;
+  outline-offset: 2px;
+}
+
+.market-variant-placeholder {
+  width: 1440px;
+  margin-inline: auto;
+  padding-block: 209px 120px;
+  zoom: var(--scale, 1);
+  font: 400 16px / 1.35 "Geologica Market", sans-serif;
+}
+
+.market-variant-placeholder p {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .market-variant-controls {
+    translate: none;
+    transition: none;
+  }
+}

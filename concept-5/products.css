@@ -1,0 +1,153 @@
+.exclusive-products {
+  /* The pagination buttons extend 10px below the visible indicators. */
+  margin-top: calc((120px - 10px) * var(--scale, 1));
+  scroll-margin-top: 64px;
+}
+
+.exclusive-products-composition {
+  width: 1600px;
+  margin-inline: auto;
+  padding-inline: 80px;
+  zoom: var(--scale, 1);
+  font-family: "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+}
+
+.exclusive-products-heading {
+  display: grid;
+  grid-template-columns: 569px 255px 1fr;
+  align-items: start;
+  min-height: 198px;
+  color: #000;
+}
+
+#products-title {
+  margin: 56px 0 0;
+  font: 500 82px / .8 "Roboto Flex", sans-serif;
+  font-variation-settings: "opsz" 82, "wdth" 35;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.exclusive-products-heading p {
+  max-width: 536px;
+  margin: 50px 0 0 54px;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.35;
+}
+
+.exclusive-products-cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.exclusive-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 237px 16px 16px;
+  border-radius: 24px;
+  background: #fff;
+  color: #171717;
+  cursor: pointer;
+}
+
+.exclusive-card-photo {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.exclusive-card-photo img {
+  position: absolute;
+  object-fit: cover;
+}
+
+.exclusive-card-frame {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 400ms ease;
+}
+
+.exclusive-card-frame.is-active {
+  opacity: 1;
+}
+
+.exclusive-card-main {
+  inset: 0 0 auto;
+  width: 100%;
+  height: 262px;
+}
+
+.exclusive-card-blur {
+  top: 238px;
+  left: -25.05%;
+  width: 150.29%;
+  height: 393px;
+  transform: scaleY(-1);
+  filter: blur(10px);
+}
+
+.exclusive-card-pagination {
+  position: absolute;
+  top: 218px;
+  inset-inline: 36px;
+  display: flex;
+  gap: 4px;
+}
+
+.exclusive-card-pagination span {
+  flex: 1;
+  height: 3px;
+  border-radius: 10px;
+  background: rgb(255 255 255 / 40%);
+}
+
+.exclusive-card-pagination .is-active {
+  background: #ededed;
+}
+
+.exclusive-card-content {
+  height: 160px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.exclusive-card-content h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  transition: color 200ms ease;
+}
+
+.exclusive-card-content p {
+  margin: 12px 0 0;
+  color: rgb(23 23 23 / 60%);
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.exclusive-card .offer-buy {
+  width: 100%;
+}
+
+.exclusive-card:hover :is(h3, .offer-buy) {
+  color: #94A045;
+}
+
+.exclusive-card-divider {
+  position: absolute;
+  bottom: 68px;
+  left: 30px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exclusive-card :is(.exclusive-card-frame, h3) {
+    transition: none;
+  }
+}

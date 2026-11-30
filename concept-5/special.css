@@ -1,0 +1,347 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url("assets/fonts/Montserrat-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+.special {
+  scroll-margin-top: 64px;
+}
+
+.special-composition {
+  position: relative;
+  width: 1600px;
+  margin-inline: auto;
+  padding-top: 209px;
+  zoom: var(--scale, 1);
+  color: #171717;
+  font-family: "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+}
+
+.special-composition :is(h2, h3, p) { margin: 0; }
+
+.special-basil {
+  position: absolute;
+  top: 121.623px;
+  left: 1222.585px;
+  width: 492.842px;
+  height: 374.792px;
+  overflow: hidden;
+  border-top-right-radius: 162px;
+  transform: rotate(-165deg) scaleY(-1);
+  pointer-events: none;
+}
+
+.special-basil img {
+  position: absolute;
+  top: -15.19%;
+  left: -15.68%;
+  width: 122.92%;
+  height: 115.19%;
+}
+
+.special-heading {
+  position: relative;
+  display: grid;
+  grid-template-columns: 878px 357px;
+  min-height: 66px;
+  margin: 0 80px 60px;
+  color: #000;
+}
+
+#special-title {
+  font: 500 82px / .8 "Roboto Flex", sans-serif;
+  font-variation-settings: "opsz" 82, "wdth" 35;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.special-heading p { font-size: 16px; font-weight: 300; line-height: 1.35; }
+
+.special-carousel { position: relative; margin-inline: 80px; }
+
+.offer {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+  border-radius: 48px;
+  background: #fceee3;
+}
+
+.offer--jam {
+  --scene-width: 132.38%;
+  --scene-height: 128.5%;
+  --scene-left: -28.11%;
+  --scene-top: -8.07%;
+  --product-width: 123.64%;
+  --product-height: 94.78%;
+  --product-left: -17.7%;
+  --product-top: 8.52%;
+}
+
+.offer--duck {
+  --scene-width: 112.88%;
+  --scene-height: 108%;
+  --scene-left: -9.48%;
+  --scene-top: -4%;
+  --product-width: 105.85%;
+  --product-height: 55.62%;
+  --product-left: -5.1%;
+  --product-top: 30.43%;
+}
+
+.offer--honey {
+  --scene-width: 139.93%;
+  --scene-height: 136.02%;
+  --scene-left: -24.26%;
+  --scene-top: -16.23%;
+  --product-width: 128.24%;
+  --product-height: 67.38%;
+  --product-left: -14.12%;
+  --product-top: 25.84%;
+}
+
+.offer-scene {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 1021px;
+  overflow: hidden;
+}
+
+.offer-scene img {
+  position: absolute;
+  top: var(--scene-top);
+  left: var(--scene-left);
+  width: var(--scene-width);
+  height: var(--scene-height);
+}
+
+.offer-scene--mirror {
+  inset: -120px -999.5px auto auto;
+  width: 1531.5px;
+  height: 720px;
+  transform: scaleX(-1);
+  filter: blur(32px);
+}
+
+.offer-banner-divider { position: absolute; left: 718px; top: -2px; }
+
+.offer-details {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  width: 652px;
+}
+
+.offer-card {
+  display: grid;
+  grid-template-columns: 397px 255px;
+  height: 364px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.offer-copy { padding: 32px; }
+
+.offer-copy .offer-tag {
+  display: inline-flex;
+  height: 42px;
+  align-items: center;
+  padding: 0 18px;
+  margin-bottom: 32px;
+  border-radius: 20px;
+  color: #fff;
+  background: #94a143;
+  font: 500 14px / 1.35 "Montserrat", sans-serif;
+}
+
+.offer-copy h3, .offer-discount strong {
+  font-family: "Roboto Flex", sans-serif;
+  font-weight: 750;
+  font-variation-settings: "wdth" 140;
+  line-height: 1;
+}
+
+.offer-copy h3 { font-size: 47px; letter-spacing: -.05em; }
+
+.offer-copy .offer-description {
+  margin-top: 16px;
+  opacity: .6;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.offer-product { position: relative; overflow: hidden; }
+
+.offer-product-photo {
+  position: absolute;
+  top: var(--product-top);
+  left: var(--product-left);
+  width: var(--product-width);
+  height: var(--product-height);
+}
+
+.offer-discount {
+  position: absolute;
+  top: 24px;
+  left: 118px;
+  width: 110px;
+  height: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding-top: 24px;
+  color: #fff;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: -.02em;
+}
+
+.offer-discount img { position: absolute; top: 2.343px; left: 2.596px; }
+.offer-discount :is(span, strong) { position: relative; }
+.offer-discount strong { font-size: 24px; letter-spacing: -.03em; }
+.offer-discount span:last-child { margin-top: -3px; }
+
+.offer-buy {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  width: 265px;
+  height: 52px;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  color: inherit;
+  font: 500 16px / 1 "Geologica Market", sans-serif;
+  letter-spacing: -.02em;
+  opacity: 1;
+  transition: color 200ms ease;
+}
+
+.offer-buy:disabled { pointer-events: none; }
+
+.offer-buy-area {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.offer-buy-area:hover .offer-buy { color: #94A045; }
+
+.offer-buy-arrow {
+  position: relative;
+  width: 30px;
+  height: 20px;
+  transition: width 200ms ease;
+}
+
+:is(.offer-buy-area, .exclusive-card):hover .offer-buy-arrow {
+  width: 45px;
+}
+
+.offer-buy-arrow::before,
+.offer-buy-arrow::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+}
+
+.offer-buy-arrow::before {
+  inset: 0 0 0 auto;
+  width: 30px;
+  mask: url("assets/special/arrow.svg") center / contain no-repeat;
+}
+
+.offer-buy-arrow::after {
+  top: 50%;
+  left: 3.45px;
+  right: 25px;
+  height: 1.6px;
+  border-radius: 1px;
+  transform: translateY(-50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offer-buy, .offer-buy-arrow { transition: none; }
+}
+
+.offer-ticket-divider { position: absolute; left: 15px; top: 363px; }
+
+.offer-pagination { display: flex; justify-content: center; gap: 4px; margin-top: 22px; }
+
+.offer-pagination button {
+  display: grid;
+  place-items: center;
+  min-width: 30px;
+  min-height: 30px;
+  padding: 10px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.offer-pagination span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 100px;
+  background: url("assets/special/pagination-dot.svg") center no-repeat;
+}
+
+.offer-pagination [aria-current="true"] span {
+  width: 48px;
+  overflow: hidden;
+  background: #d9d9d9;
+}
+
+.offer-pagination [aria-current="true"] span::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: #171717;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.special-carousel.is-running [aria-current="true"] span::before {
+  animation: offer-progress 5s linear forwards;
+}
+
+@keyframes offer-progress { to { transform: scaleX(1); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .special-carousel.is-running [aria-current="true"] span::before {
+    animation: none;
+    transform: none;
+  }
+}
+
+.offer-book {
+  width: 1440px;
+  height: 480px;
+  cursor: grab;
+  user-select: none;
+}
+
+.offer-book.is-dragging {
+  cursor: grabbing;
+}
+
+.offer-page {
+  overflow: hidden;
+}
+
+.offer-page > .offer {
+  width: 1440px;
+}
+
+.offer-page--right > .offer {
+  left: -720px;
+}
+

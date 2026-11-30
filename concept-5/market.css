@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "Geologica Market";
+  src: url("assets/fonts/geologica-variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.market {
+  --unit: calc(1px * var(--scale, 1));
+  scroll-margin-top: 64px;
+  margin-top: var(--hero-space, max(736px, calc(100vh - 64px)));
+  color: #fff;
+  background: #fff url("assets/market/bg-new.png") center / auto 100% no-repeat;
+}
+
+.market-composition {
+  position: relative;
+  width: calc(1600 * var(--unit));
+  max-width: 100%;
+  margin-inline: auto;
+  aspect-ratio: 2400 / 1752;
+  text-align: center;
+}
+
+#market-title {
+  position: absolute;
+  inset: calc(220 * var(--unit)) 0 auto;
+  margin: 0;
+  font: 600 calc(200 * var(--unit)) / .8 "Roboto Flex", sans-serif;
+  font-stretch: 25%;
+  font-variation-settings: "opsz" 144, "GRAD" 0, "XOPQ" 96, "XTRA" 468,
+    "YOPQ" 79, "YTAS" 750, "YTDE" -203, "YTFI" 738, "YTLC" 514, "YTUC" 712, "wdth" 25;
+  text-transform: uppercase;
+}
+
+.market-description {
+  position: absolute;
+  top: calc(562 * var(--unit));
+  left: calc(806.5 * var(--unit));
+  transform: translateX(-50%);
+  width: calc(528 * var(--unit));
+  margin: 0;
+  font: 300 calc(20 * var(--unit)) / 1.35 "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+}
+
+.market-categories {
+  position: absolute;
+  inset: calc(743 * var(--unit)) 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: calc(8 * var(--unit));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.market-categories li {
+  display: flex;
+  align-items: center;
+  height: calc(80 * var(--unit));
+  padding-inline: calc(32 * var(--unit));
+  border: calc(1 * var(--unit)) solid #e8e8e8;
+  border-radius: 100px;
+  background: rgb(0 0 0 / 20%);
+  backdrop-filter: blur(calc(12 * var(--unit)));
+  font: 400 calc(24 * var(--unit)) / 1.35 "Geologica Market", sans-serif;
+  font-variation-settings: "CRSV" 0, "SHRP" 0;
+  letter-spacing: -.02em;
+  white-space: nowrap;
+}
