@@ -4,6 +4,9 @@
 *{box-sizing:border-box}
 html,body{margin:0;width:100%;min-height:100%;background:#fff;color:#13151a}
 body{overflow-x:hidden}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
 .artboard{position:absolute;left:var(--board-left,0px);top:64px;width:1600px;height:var(--board-height,840px);transform:scale(var(--scale,1));transform-origin:top left}
 .hero{position:absolute;left:0;top:0;width:1600px;height:var(--board-height,840px);isolation:isolate;overflow:hidden;touch-action:pan-y;outline:none;user-select:none;cursor:grab}
 .hero:focus-visible{outline:2px solid #df2836;outline-offset:-4px}

@@ -10,6 +10,9 @@
   scroll-margin-top: 64px;
   margin-top: var(--hero-space, max(736px, calc(100vh - 64px)));
   color: #fff;
+}
+
+.market-artwork {
   background: #fff url("assets/market/bg-new.png") center / auto 100% no-repeat;
 }
 
