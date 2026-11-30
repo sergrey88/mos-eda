@@ -59,16 +59,37 @@
 }
 
 .market-categories li {
+  position: relative;
   display: flex;
   align-items: center;
   height: calc(80 * var(--unit));
-  padding-inline: calc(32 * var(--unit));
-  border: calc(1 * var(--unit)) solid #e8e8e8;
+  padding-inline: calc(33 * var(--unit));
   border-radius: 100px;
-  background: rgb(0 0 0 / 20%);
-  backdrop-filter: blur(calc(12 * var(--unit)));
   font: 400 calc(24 * var(--unit)) / 1.35 "Geologica Market", sans-serif;
   font-variation-settings: "CRSV" 0, "SHRP" 0;
   letter-spacing: -.02em;
   white-space: nowrap;
+}
+
+.market-categories li::before,
+.market-categories li::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.market-categories li::before {
+  background: rgb(0 0 0 / 20%);
+  backdrop-filter: blur(calc(12 * var(--unit)));
+}
+
+.market-categories li > span {
+  position: relative;
+}
+
+.market-categories li::after {
+  border: calc(1 * var(--unit)) solid #e8e8e8;
+  mix-blend-mode: overlay;
 }
