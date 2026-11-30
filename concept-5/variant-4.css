@@ -27,20 +27,10 @@
 }
 
 .v4-special-basil {
-  top: 161.08px;
-  left: 1185.67px;
-  width: 605.798px;
-  height: 370.883px;
-  overflow: hidden;
-  border-top-right-radius: 215.861px;
+  top: 149px;
+  right: 30px;
+  width: 352px;
   transform: rotate(-165deg) scaleY(-1);
-}
-
-.v4-special-basil img {
-  position: absolute;
-  top: -16.4%;
-  width: 100%;
-  height: 116.4%;
 }
 
 .v4-special-berries {
@@ -50,10 +40,14 @@
   height: 256px;
 }
 
-.v4-special-cards {
+.v4-special-viewport {
   position: absolute;
   top: 395px;
-  left: 80px;
+  inset-inline: 80px;
+  overflow: clip;
+}
+
+.v4-special-cards {
   display: flex;
   gap: 48px;
   touch-action: pan-y;
