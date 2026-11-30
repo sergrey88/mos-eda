@@ -20,12 +20,19 @@ function resize(){
 resize();addEventListener('resize',resize);
 
 function render(){
-  cards.forEach((el,index)=>{
+  const frames=cards.map((_,index)=>{
     const entry=motion.reduced?{opacity:1,offset:0,expansion:1,yOffset:0}:entrance(elapsed,index);
     const p=sampleOrbit(cardPhase(index)+motion.phase-entry.offset);
+    return {entry,p};
+  });
+  const maxWidth=Math.max(...frames.map(({p})=>p.w));
+
+  cards.forEach((el,index)=>{
+    const {entry,p}=frames[index];
     const x=800+(p.x-800)*entry.expansion,y=360+(p.y-360)*entry.expansion+entry.yOffset;
     el.style.width=`${p.w.toFixed(3)}px`;
     el.style.height=`${p.h.toFixed(3)}px`;
+    el.style.borderRadius=`${(32*p.w/maxWidth).toFixed(3)}px`;
     el.style.transform=`translate3d(${(x-p.w/2).toFixed(3)}px,${(y-p.h/2).toFixed(3)}px,0)`;
     el.style.opacity=(entry.opacity*p.a).toFixed(4);
     el.style.visibility=entry.opacity>.001?'visible':'hidden';
