@@ -84,10 +84,6 @@
   top: 69px;
 }
 
-.v4-special-cards .v3-offer--cheese .v3-offer-buy {
-  border-radius: 100px;
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .v4-special-cards {
     transition: transform 360ms ease;
@@ -176,4 +172,94 @@
   top: 159px;
   left: 14px;
   pointer-events: none;
+}
+
+.v4-special-cards .v3-offer {
+  overflow: visible;
+  background: transparent;
+}
+
+.v4-offer-surface,
+.v4-offer-background,
+.v4-offer-images {
+  position: absolute;
+  inset: 0;
+}
+
+.v4-offer-surface,
+.v4-offer-background {
+  border-radius: inherit;
+}
+
+.v4-offer-background {
+  overflow: hidden;
+  background: #f0e1d5;
+}
+
+@media (any-hover: hover) and (prefers-reduced-motion: no-preference) {
+  .v4-special-viewport {
+    --offer-perspective: 1000px;
+    --offer-lift: 34px;
+    --offer-title-depth: 64px;
+    --offer-button-depth: 88px;
+    --offer-button-rise: -18px;
+    --offer-motion-duration: 420ms;
+    --offer-motion-easing: cubic-bezier(.2, .8, .2, 1);
+  }
+
+  .v4-special-viewport:has(.is-tilting) {
+    overflow-clip-margin: 80px;
+  }
+
+  .v4-special-cards:has(.is-tilting):not(.is-shifted) > :last-child,
+  .v4-special-cards.is-shifted:has(.is-tilting) > :first-child {
+    visibility: hidden;
+  }
+
+  .v4-special-cards .is-tilting {
+    z-index: 4;
+  }
+
+  .v4-offer-surface {
+    transform-style: preserve-3d;
+    pointer-events: none;
+  }
+
+  .v4-offer-surface .v3-offer-buy-area {
+    pointer-events: auto;
+  }
+
+  .v4-offer-surface,
+  .v4-offer-images,
+  .v4-offer-surface h3,
+  .v4-offer-surface .v3-offer-buy-area {
+    transition: transform var(--offer-motion-duration) var(--offer-motion-easing);
+  }
+
+  .v4-offer-surface {
+    transform: perspective(var(--offer-perspective))
+      translate3d(var(--offer-x, 0px), var(--offer-y, 0px), var(--offer-z, 0px))
+      rotateX(var(--offer-rx, 0deg)) rotateY(var(--offer-ry, 0deg));
+  }
+
+  .v4-offer-images {
+    transform: translate(var(--offer-image-x, 0px), var(--offer-image-y, 0px))
+      scale(var(--offer-image-scale, 1));
+  }
+
+  .v4-offer-surface h3 {
+    transform: translateZ(var(--offer-title-z, 0px));
+  }
+
+  .v4-offer-surface .v3-offer-buy-area {
+    transform: translate3d(0, var(--offer-button-y, 0px), var(--offer-button-z, 0px));
+  }
+
+  .is-tilting.has-tilt {
+    --offer-z: var(--offer-lift);
+    --offer-title-z: var(--offer-title-depth);
+    --offer-button-z: var(--offer-button-depth);
+    --offer-button-y: var(--offer-button-rise);
+    --offer-image-scale: 1.04;
+  }
 }
